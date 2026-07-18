@@ -1,0 +1,232 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+evolve_venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation
+docs/_build/
+site/
+
+# Logs (only ignore specific log files)
+*.log
+logs/*.log
+trading/logs/*.log
+trading/logs/*.jsonl
+logs/
+
+# Data (only ignore specific data files)
+data/private/
+data/sensitive/
+data/temp/
+*.private.csv
+*.private.json
+*.private.pkl
+*.private.h5
+*.private.db
+*.private.sqlite3
+
+# Per-user DB (never commit)
+data/users.db
+data/users.db-shm
+data/users.db-wal
+data/*.db
+# SQLite WAL/SHM sidecars (ephemeral; any DB name, e.g. signal_scores)
+*.db-shm
+*.db-wal
+
+# Models (only ignore specific model files)
+models/private/
+models/sensitive/
+models/temp/
+*.private.h5
+*.private.pkl
+*.private.joblib
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+dev/notebooks/
+
+# CatBoost / training artifacts (auto-generated, change every run)
+catboost_info/
+
+# Cache
+.cache/
+cache/
+*.cache
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.pth
+*.model
+
+# Security
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.p7m
+*.p7s
+*.p8
+*.p10
+
+# Project specific
+trading_dashboard.egg-info/
+
+# Archive and audit docs (do not commit)
+_dead_code/
+AGENT_AUDIT.md
+AGENT_UPGRADE.md
+AUDIT_REPORT.md
+BACKTEST_FIX.md
+CLEANUP.md
+CODEBASE_STATE.md
+HOME_PAGE.md
+INTEGRATION_CHECK.md
+LLM_SELECTOR.md
+MEMORY_LAYER.md
+NAV_FIX.md
+NL_INTERFACE.md
+P1_FIXES.md
+P2_FIXES.md
+P3P4_FIXES.md
+PAGES_FIXED.md
+PARTIAL_PAGES_AUDIT.md
+PERFORMANCE_FIXES.md
+RUNTIME_FIXES.md
+SMOKE_TEST.md
+TEST_FIX.md
+REQUIREMENTS_AUDIT.md
+INSTALL_GUIDE.md
+AGENT_ARCHITECTURE.md
+AGENT_RATIONALIZATION.md
+BROKEN_CHAINS_FIXED.md
+CONNECTIVITY_AUDIT.md
+MONITORING_WIRED.md
+
+# SSL Certificates and Keys
+certs/
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+
+# Configuration files with sensitive data
+config/*.local.yaml
+config/*.local.json
+config/*.local.py
+config/settings.json
+config/secrets/
+config/credentials/
+
+# Test configuration with sensitive data
+tests/config/
+tests/secrets/
+tests/credentials/
+
+# Runtime artifacts
+*.pkl
+*.pdf
+*.db
+reports/*.html
+reports/*.pdf
+reports/*.pkl 
+# API configuration files (sensitive)
+config/agent_config.json
+config/*_config.json
+config/api_*.json
+
+hybrid_weights.json
+hybrid_performance.json
+memory.json
+.cache/
+
+hybrid_performance.json.backup
+hybrid_weights.json.backup
+
+results/portfolio_optimization/
+.github/workflows/

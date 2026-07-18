@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-07-16T01:02:23.173210+00:00",
+  "symbols_clearing_min_rows_30": 0,
+  "return_7d_filled_after_backfill": 0,
+  "return_7d_still_null_too_young": 0,
+  "max_filled_per_symbol_approx": 0,
+  "thresholds": {
+    "per_symbol_min_rows": 30,
+    "global_min_rows": 100
+  },
+  "ic_active": false,
+  "finding": "signal_scores.db does not exist \u2014 zero filled score\u2192return pairs. Edge test deferred.",
+  "source": "trading.research.ai_score_edge.audit_ai_score_availability"
+}
